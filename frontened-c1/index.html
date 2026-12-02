@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MediCare - Smart Hospital Portal</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- HEADER & NAVBAR -->
+  <header class="navbar">
+    <div class="logo"><i class="fa-solid fa-hospital"></i> MediCare</div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#features">Services</a></li>
+        <li><a href="#doctors">Doctors</a></li>
+        <li><a href="#booking">Book Appointment</a></li>
+        <li><a href="#appointments-section">Appointments</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section id="hero" class="hero">
+    <div class="hero-content">
+      <h1>Your Health, Our Top Priority</h1>
+      <p>Streamlined healthcare scheduling and top-tier medical consultation at your fingertips.</p>
+      <a href="#booking" class="btn">Book an Appointment</a>
+    </div>
+  </section>
+
+  <!-- FEATURES / SERVICES SECTION -->
+  <section id="features" class="features">
+    <h2>Our Core Services</h2>
+    <div class="grid-container">
+      <article class="card">
+        <i class="fa-solid fa-user-doctor icon"></i>
+        <h3>Specialist Consultation</h3>
+        <p>Access qualified doctors across Cardiology, Neurology, Pediatrics, and more.</p>
+      </article>
+      <article class="card">
+        <i class="fa-solid fa-calendar-check icon"></i>
+        <h3>Instant Slot Booking</h3>
+        <p>Select your preferred time slot and confirm appointments seamlessly.</p>
+      </article>
+      <article class="card">
+        <i class="fa-solid fa-clock icon"></i>
+        <h3>24/7 Emergency Care</h3>
+        <p>Round-the-clock medical assistance and emergency response support.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- DOCTOR SCHEDULE TABLE -->
+  <section id="doctors" class="doctor-table-section">
+    <h2>Doctor Availability Schedule</h2>
+    <div class="filter-bar">
+      <label for="specFilter">Filter by Specialization:</label>
+      <select id="specFilter">
+        <option value="All">All</option>
+        <option value="General Medicine">General Medicine</option>
+        <option value="Cardiology">Cardiology</option>
+        <option value="Pediatrics">Pediatrics</option>
+        <option value="Dermatology">Dermatology</option>
+      </select>
+    </div>
+    <table class="schedule-table">
+      <thead>
+        <tr>
+          <th>Doctor Name</th>
+          <th>Specialization</th>
+          <th>Available Days</th>
+          <th>Consultation Fee</th>
+        </tr>
+      </thead>
+      <tbody id="scheduleBody">
+        <tr>
+          <td colspan="4">Loading doctors...</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- APPOINTMENT BOOKING FORM -->
+  <section id="booking" class="booking-section">
+    <h2>Book an Appointment</h2>
+    <form class="appointment-form" id="appointmentForm">
+      <div class="form-group">
+        <label for="patientName">Patient Full Name:</label>
+        <input type="text" id="patientName" name="patientName" placeholder="Enter your full name" required>
+      </div>
+
+      <div class="form-group">
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone" name="phone" placeholder="Enter contact number" required>
+      </div>
+
+      <div class="form-group">
+        <label for="doctor">Select Doctor:</label>
+        <select id="doctor" name="doctor" required>
+          <option value="">-- Choose Doctor --</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="date">Preferred Date:</label>
+        <input type="date" id="date" name="date" required>
+      </div>
+
+      <div class="form-group">
+        <label for="timeSlot">Preferred Time Slot:</label>
+        <select id="timeSlot" name="timeSlot" required>
+          <option value="">-- Choose Time Slot --</option>
+          <option value="09:00 AM">09:00 AM</option>
+          <option value="10:30 AM">10:30 AM</option>
+          <option value="12:00 PM">12:00 PM</option>
+          <option value="02:30 PM">02:30 PM</option>
+          <option value="04:30 PM">04:30 PM</option>
+        </select>
+      </div>
+
+      <button type="submit" class="btn-submit">Confirm Booking</button>
+      <p id="formMessage"></p>
+    </form>
+  </section>
+
+  <!-- LIVE APPOINTMENTS LIST -->
+  <section id="appointments-section" class="doctor-table-section">
+    <h2>Scheduled Appointments</h2>
+    <div class="filter-bar">
+      <label for="statusFilter">Filter by Status:</label>
+      <select id="statusFilter">
+        <option value="All">All</option>
+        <option value="Confirmed">Confirmed</option>
+        <option value="Pending">Pending</option>
+        <option value="Completed">Completed</option>
+        <option value="Cancelled">Cancelled</option>
+      </select>
+    </div>
+    <table class="schedule-table">
+      <thead>
+        <tr>
+          <th>Patient</th>
+          <th>Doctor &amp; Dept</th>
+          <th>Date &amp; Slot</th>
+          <th>Status</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="appointmentsBody">
+        <tr>
+          <td colspan="5">Loading appointments...</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- FOOTER (WITH PERSONALIZATION) -->
+  <footer>
+    <p>&copy; 2026 MediCare Portal. All Rights Reserved.</p>
+    <p class="personalization">Designed &amp; Developed by: <strong>Neha Yadav</strong> | Roll No: <strong>41@lj.ac.in</strong></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "name": "Dr. Neha Yadav",
+    "specialization": "General Medicine",
+    "days": "Mon - Fri",
+    "fee": 500
+  },
+  {
+    "id": 2,
+    "name": "Dr. Rajesh Sharma",
+    "specialization": "Cardiology",
+    "days": "Mon, Wed, Fri",
+    "fee": 800
+  }
+]
