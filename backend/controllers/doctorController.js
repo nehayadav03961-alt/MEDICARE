@@ -1,6 +1,6 @@
 const fs = require('fs');
 const path = require('path');
-const Doctor = require('../models/doctor');
+const Doctor = require('../models/Doctor');
 
 const doctorsFilePath = path.join(__dirname, '..', 'data', 'doctors.json');
 
