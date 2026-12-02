@@ -1,5 +1,7 @@
-export const APPOINTMENTS_API = 'http://localhost:5000/api/appointments';
-export const DOCTORS_API = 'http://localhost:5000/api/doctors';
+const BASE_URL = import.meta.env.VITE_API_URL || 'https://medicare-v5fe.onrender.com';
+
+export const APPOINTMENTS_API = `${BASE_URL}/api/appointments`;
+export const DOCTORS_API = `${BASE_URL}/api/doctors`;
 
 export const fallbackDoctors = [
   {
