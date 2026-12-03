@@ -36,6 +36,14 @@ const initialDoctors = [
     availableDays: 'Mon - Thu',
     consultationFee: 700,
     isActive: true
+  },
+  {
+    name: 'Dr. Chaitanya',
+    specialization: 'Heart Surgeon',
+    department: 'Cardiology',
+    availableDays: 'Thu-Fri',
+    consultationFee: 1000,
+    isActive: true
   }
 ];
 

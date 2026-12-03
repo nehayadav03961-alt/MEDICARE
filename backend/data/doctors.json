@@ -12,5 +12,12 @@
     "specialization": "Cardiology",
     "days": "Mon, Wed, Fri",
     "fee": 800
-  }
+  },
+  {
+  "id": 3,
+  "name": "Dr. Chaitanya",
+  "specialization": "Heart Surgeon",
+  "days": "Thu-Fri",
+  "fee": 1000
+}
 ]
